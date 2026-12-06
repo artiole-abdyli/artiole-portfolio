@@ -398,3 +398,19 @@ to{opacity:1;transform:translateY(0)}
 .drop-in{display:block;opacity:0;transform:translateY(-34px)}
 .drop-in.is-shown{animation:title-drop 1.15s cubic-bezier(.22,.9,.3,1.08) forwards}
 @media(prefers-reduced-motion:reduce){.drop-in{opacity:1;transform:none}.drop-in.is-shown{animation:none}}
+
+/* Technical skills: constant shine + gentle movement */
+.stack-grid .tool-card{position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.stack-grid .tool-card::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.85) 50%,transparent 65%);transform:translateX(-120%);animation:card-shine 6s ease-in-out infinite}
+.stack-grid .tool-card-violet::after{background:linear-gradient(115deg,transparent 35%,rgba(181,186,255,.35) 50%,transparent 65%)}
+.stack-grid .tool-card-orange::after{background:linear-gradient(115deg,transparent 35%,rgba(255,196,140,.35) 50%,transparent 65%);animation-delay:1.5s}
+.stack-grid .tool-card-blue::after{background:linear-gradient(115deg,transparent 35%,rgba(140,196,255,.35) 50%,transparent 65%);animation-delay:3s}
+.stack-grid .tool-card-green::after{background:linear-gradient(115deg,transparent 35%,rgba(140,220,165,.35) 50%,transparent 65%);animation-delay:4.5s}
+.stack-grid .tool-icon{animation:icon-float 3.2s ease-in-out infinite}
+.stack-grid .tool-card-orange .tool-icon{animation-delay:.4s}
+.stack-grid .tool-card-blue .tool-icon{animation-delay:.8s}
+.stack-grid .tool-card-green .tool-icon{animation-delay:1.2s}
+.stack-grid .tool-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(22,32,28,.10);border-color:#d6dbd4}
+@keyframes card-shine{0%{transform:translateX(-120%)}35%,100%{transform:translateX(120%)}}
+@keyframes icon-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.stack-grid .tool-card::after,.stack-grid .tool-icon{animation:none}.stack-grid .tool-card::after{display:none}.stack-grid .tool-card:hover{transform:none}}
