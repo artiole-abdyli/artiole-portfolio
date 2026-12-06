@@ -283,7 +283,7 @@ export default function Home() {
 
           <div>
             <p>
-              For more than four years at Mesh Web Company, I&apos;ve worked
+              For more than four years of experience, I&apos;ve worked
               across the full product lifecycle—from the data and APIs
               underneath to the interfaces people use every day.
             </p>
