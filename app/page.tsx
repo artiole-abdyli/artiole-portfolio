@@ -143,7 +143,7 @@ export default function Home() {
         <a
           className="brand"
           href="#top"
-          aria-label="aabdylidev home"
+          aria-label="artioledev home"
         >
           <code>
             &lt;<span>artioledev</span>/&gt;
@@ -177,7 +177,7 @@ export default function Home() {
     </a>
 
     <p className="hero-kicker">
-      Laravel · Next.js · React · Full Stack
+      Laravel · Next.js · React · Python · PostgreSQL · Full Stack
     </p>
 
     <h1 className="hero-title">
@@ -243,7 +243,9 @@ export default function Home() {
           {"\n"}  stack: [
           {"\n"}    <strong>&quot;Laravel&quot;</strong>,
           {"\n"}    <strong>&quot;Next.js&quot;</strong>,
-          {"\n"}    <strong>&quot;React&quot;</strong>
+          {"\n"}    <strong>&quot;React&quot;</strong>,
+          {"\n"}    <strong>&quot;Python&quot;</strong>,
+          {"\n"}    <strong>&quot;PostgreSQL&quot;</strong>
           {"\n"}  ],
           {"\n"}  experience: <mark>4+</mark> years,
           {"\n"}  availability: <strong>&quot;open&quot;</strong>

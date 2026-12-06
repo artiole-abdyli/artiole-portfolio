@@ -2,7 +2,9 @@
 
 .brand{display:flex!important;align-items:center!important;font:700 22px/1 ui-monospace,SFMono-Regular,Menlo,monospace!important;letter-spacing:-.08em!important}
 .brand code{font:inherit}
-.brand code span{color:#6744be}
+.brand code span{color:#6744be;background:linear-gradient(90deg,#6744be 0%,#6744be 35%,#b5baff 50%,#6744be 65%,#6744be 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brand-shimmer 3.5s linear infinite}
+@keyframes brand-shimmer{from{background-position:100% 0}to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.brand code span{animation:none;-webkit-text-fill-color:#6744be}}
 .nav{position:sticky;top:0;z-index:50;background:var(--paper)}
 .nav-links{margin-left:auto;font-size:18px;}
 
@@ -64,7 +66,7 @@ h1 em{color:#6744be}
 @media(prefers-reduced-motion:reduce){.button{transition:none}
 .button:hover{transform:none}
 }
-.button-dark span{color:var(--lime);font-size:16px;transition:transform .25s ease}
+.button-dark span{color:#fff;font-size:16px;transition:transform .25s ease}
 .button-dark:hover span{transform:translateX(4px)}
 .text-link{font-size:13px;font-weight:700;border-bottom:1px solid #9ca49f;padding-bottom:3px}
 .text-link span{color:#7250c7;margin-left:5px}
