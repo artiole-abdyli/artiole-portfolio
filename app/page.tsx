@@ -196,7 +196,9 @@ export default function Home() {
         Explore my work
       </a>
 
-     
+      <a className="button button-outline" href="#contact">
+        Contact
+      </a>
     </div>
 
     <div className="hero-meta">
