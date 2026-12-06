@@ -39,6 +39,17 @@ const projects = [
     accent: "blue",
     image: "/projects/jobsmentor.jpg",
   },
+  {
+    number: "05",
+    title: "Matter Workspace",
+    type: "Personal project · legal workspace",
+    description:
+      "A matter management workspace for law firms, where teams track matters and clients, manage case documents and send them out for electronic signature, all from one dashboard.",
+    stack: ["Next.js", "NestJS", "PostgreSQL"],
+    accent: "teal",
+    image: "/projects/matter-workspace.jpg",
+    link: "https://REPLACE-WITH-LIVE-URL",
+  },
 ];
 
 const capabilities = [
@@ -327,6 +338,17 @@ export default function Home() {
                       <span key={item}>{item}</span>
                     ))}
                   </div>
+
+                  {project.link && (
+                    <a
+                      className="project-link"
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Visit project <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
                 </div>
               </article>
             ))}

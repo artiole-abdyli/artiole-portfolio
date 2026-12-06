@@ -118,6 +118,10 @@ h1 em{color:#6744be}
 .project-coral .visual-shape{background:#f27b50}
 .project-blue .project-visual{background:#cfe8ff}
 .project-blue .visual-shape{background:#3d86c9}
+.project-teal .project-visual{background:#cdeee6}
+.project-teal .visual-shape{background:#2f9e85}
+.project-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:12px;font-weight:600;color:var(--lime);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.project-link:hover{border-bottom-color:var(--lime)}
 .project-info{padding:22px 24px 25px}
 .project-type{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#aab8ae;margin-bottom:10px}
 .project h3{font-size:28px;margin-bottom:9px}
