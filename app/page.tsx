@@ -180,9 +180,9 @@ export default function Home() {
       Laravel · Next.js · React · Full Stack
     </p>
 
-    <h1>
-      <span>Artiole Abdyli -Full stack developer</span>
-      
+    <h1 className="hero-title">
+      <span className="hero-line">Artiole Abdyli</span>
+      <span className="hero-line">-Full stack developer</span>
     </h1>
 
     <p className="hero-intro">

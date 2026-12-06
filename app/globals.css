@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 h1,h2,h3,p{margin-top:0}
 h1,h2,h3{letter-spacing:-.06em}
 em{font-family:Georgia,'Times New Roman',serif;font-weight:400}
-h1{font-size:clamp(58px,6.9vw,92px);line-height:.94;margin:26px 0 28px;font-weight:800}
+h1{font-size:clamp(44px,5.1vw,70px);line-height:1;margin:26px 0 28px;font-weight:800}
 h1 em{color:#6744be}
 .hero-intro{max-width:437px;font-size:18px;line-height:1.55;color:#536057}
 .hero-actions{display:flex;align-items:center;gap:28px;margin-top:35px}
@@ -365,6 +365,14 @@ footer{background:#111111;color:#ffffff;padding:83px 0 27px}
 @keyframes grid-drift{0%{background-position:0 0,0 0;opacity:.48}
 50%{opacity:.88}
 100%{background-position:51px 51px,51px 51px;opacity:.48}
+}
+@keyframes title-drop{from{opacity:0;transform:translateY(-34px)}
+to{opacity:1;transform:translateY(0)}
+}
+.hero-title .hero-line{display:block;opacity:0;animation:title-drop .72s cubic-bezier(.22,.9,.3,1.08) forwards}
+.hero-title .hero-line:nth-child(1){animation-delay:.08s}
+.hero-title .hero-line:nth-child(2){animation-delay:.22s}
+@media(prefers-reduced-motion:reduce){.hero-title .hero-line{animation:none;opacity:1}
 }
 .grid-lines{animation:grid-drift 5s linear infinite}
 @media(prefers-reduced-motion:reduce){.grid-lines{animation:none}
