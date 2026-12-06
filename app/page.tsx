@@ -446,7 +446,7 @@ export default function Home() {
 
             <a
               className="contact-option"
-              href="https://www.linkedin.com/in/artiole-abdyli"
+              href="https://www.linkedin.com/in/artiole-abdyli-5251bb229/"
               target="_blank"
               rel="noreferrer"
             >

@@ -399,23 +399,18 @@ to{opacity:1;transform:translateY(0)}
 .drop-in.is-shown{animation:title-drop 1.15s cubic-bezier(.22,.9,.3,1.08) forwards}
 @media(prefers-reduced-motion:reduce){.drop-in{opacity:1;transform:none}.drop-in.is-shown{animation:none}}
 
-/* Technical skills: thin accent line + floating icon */
-.stack-grid .tool-card{--accent:#6744be;position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
-.stack-grid .tool-card-orange{--accent:#c56d21}
-.stack-grid .tool-card-blue{--accent:#337bb4}
-.stack-grid .tool-card-green{--accent:#348050}
-.stack-grid .tool-card::before{content:"";position:absolute;top:0;left:0;height:2px;width:40%;background:linear-gradient(90deg,transparent,var(--accent),transparent);animation:card-line 4s ease-in-out infinite;pointer-events:none}
-.stack-grid .tool-card-orange::before{animation-delay:1s}
-.stack-grid .tool-card-blue::before{animation-delay:2s}
-.stack-grid .tool-card-green::before{animation-delay:3s}
-.stack-grid .tool-icon{animation:icon-float 3.2s ease-in-out infinite}
-.stack-grid .tool-card-orange .tool-icon{animation-delay:.4s}
-.stack-grid .tool-card-blue .tool-icon{animation-delay:.8s}
-.stack-grid .tool-card-green .tool-icon{animation-delay:1.2s}
-.stack-grid .tool-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(22,32,28,.10);border-color:var(--accent)}
-@keyframes card-line{0%{transform:translateX(-100%)}60%,100%{transform:translateX(250%)}}
-@keyframes icon-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@media(prefers-reduced-motion:reduce){.stack-grid .tool-card::before{display:none}.stack-grid .tool-icon{animation:none}.stack-grid .tool-card:hover{transform:none}}
+/* Technical skills: shimmering, hopping titles */
+.stack-grid .tool-card{--accent:#6744be;--accent-light:#b5baff;transition:transform .3s ease,box-shadow .3s ease}
+.stack-grid .tool-card-orange{--accent:#c56d21;--accent-light:#ffc48c}
+.stack-grid .tool-card-blue{--accent:#337bb4;--accent-light:#8cc4ff}
+.stack-grid .tool-card-green{--accent:#348050;--accent-light:#8cdca5}
+.stack-grid .tool-card h3{display:inline-block;background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 38%,var(--accent) 45%,var(--accent-light) 50%,var(--accent) 55%,var(--ink) 62%,var(--ink) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brand-shimmer 4s linear infinite,title-hop 4s ease-in-out infinite}
+.stack-grid .tool-card-orange h3{animation-delay:1s}
+.stack-grid .tool-card-blue h3{animation-delay:2s}
+.stack-grid .tool-card-green h3{animation-delay:3s}
+.stack-grid .tool-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(22,32,28,.10)}
+@keyframes title-hop{0%,40%,100%{transform:translateY(0)}48%{transform:translateY(-6px)}56%{transform:translateY(0)}62%{transform:translateY(-2px)}68%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.stack-grid .tool-card h3{animation:none;-webkit-text-fill-color:var(--ink)}.stack-grid .tool-card:hover{transform:none}}
 
 /* Contact title: same shimmer as the logo */
 .contact-title .drop-in{background:linear-gradient(90deg,#15203a 0%,#15203a 38%,#6744be 45%,#b5baff 50%,#6744be 55%,#15203a 62%,#15203a 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
