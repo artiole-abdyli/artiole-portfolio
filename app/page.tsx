@@ -48,6 +48,7 @@ const projects = [
     stack: ["Next.js", "NestJS", "PostgreSQL"],
     accent: "teal",
     image: "/projects/matter-workspace.jpg",
+    link: "https://amanet-legal-workspace-production.up.railway.app",
   },
 ];
 
