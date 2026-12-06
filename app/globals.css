@@ -394,3 +394,7 @@ to{opacity:1;transform:translateY(0)}
 .stack-grid .tool-card h3{font-size:18px}
 .stack-grid .tool-card>p{font-size:12px}
 }
+
+.drop-in{display:block;opacity:0;transform:translateY(-34px)}
+.drop-in.is-shown{animation:title-drop 1.15s cubic-bezier(.22,.9,.3,1.08) forwards}
+@media(prefers-reduced-motion:reduce){.drop-in{opacity:1;transform:none}.drop-in.is-shown{animation:none}}

@@ -1,3 +1,5 @@
+import { DropIn } from "./drop-in";
+
 const projects = [
   {
     number: "01",
@@ -421,7 +423,7 @@ export default function Home() {
           <p className="contact-kicker">05 — Contact</p>
 
           <h2 className="contact-title">
-            Let&apos;s build something great.
+            <DropIn>Let&apos;s build something great.</DropIn>
           </h2>
 
           <p className="contact-intro">
