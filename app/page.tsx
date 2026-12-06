@@ -195,11 +195,11 @@ export default function Home() {
 
     <div className="hero-actions">
       <a className="button button-dark" href="#work">
-        Explore my work <span aria-hidden="true">&rarr;</span>
+        Explore my work <span aria-hidden="true" color="white">&rarr;</span>
       </a>
 
       <a className="button button-outline" href="#contact">
-        Contact
+        Contact me
       </a>
     </div>
 
