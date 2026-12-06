@@ -48,7 +48,6 @@ const projects = [
     stack: ["Next.js", "NestJS", "PostgreSQL"],
     accent: "teal",
     image: "/projects/matter-workspace.jpg",
-    link: "https://amanet-legal-workspace-production.up.railway.app",
   },
 ];
 
@@ -338,17 +337,6 @@ export default function Home() {
                       <span key={item}>{item}</span>
                     ))}
                   </div>
-
-                  {project.link && (
-                    <a
-                      className="project-link"
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Visit project <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
                 </div>
               </article>
             ))}
