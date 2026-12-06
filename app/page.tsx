@@ -4,7 +4,7 @@ const projects = [
   {
     number: "01",
     title: "Mesh App",
-    type: "Business management platform",
+    type: "Mesh WEB · business management platform",
     description:
       "A comprehensive business management platform that brings together CRM, sales, project and task management, time tracking, documents, invoicing, finance, reporting and automation, providing businesses with a centralized system to manage their daily operations.",
     stack: ["Laravel", "Next.js", "MySQL"],
@@ -14,7 +14,7 @@ const projects = [
   {
     number: "02",
     title: "CRM & Webshop",
-    type: "German client · outsourced development",
+    type: "Mesh WEB · German client, outsourced development",
     description:
       "A CRM and webshop for an international business, with pipeline management, invoicing, forecasting, order processing and delivery tracking.",
     stack: ["Next.js", "Refine", "Supabase"],
@@ -24,7 +24,7 @@ const projects = [
   {
     number: "03",
     title: "Woostock",
-    type: "Commerce management & integration",
+    type: "Mesh WEB · commerce management & integration",
     description:
       "A custom commerce management platform with real-time two-way synchronization with WooCommerce. Products, customers and orders are synchronized between the application and online store, keeping both systems consistently up to date.",
     stack: ["Laravel", "Next.js", "WooCommerce API"],
@@ -34,7 +34,7 @@ const projects = [
   {
     number: "04",
     title: "Jobsmentor",
-    type: "Multilingual job platform",
+    type: "Mesh WEB · multilingual job platform",
     description:
       "A multilingual, role-based job platform supporting candidates, companies and super administrators. Candidates could apply for jobs, companies managed their own users, postings and applications, while super administrators managed companies and platform-wide operations.",
     stack: ["Laravel", "Next.js", "REST APIs"],
@@ -206,7 +206,7 @@ export default function Home() {
     <div className="hero-meta">
       <div>
         <strong>4+</strong>
-        <span>Years experience</span>
+        <span>Years at Mesh WEB</span>
       </div>
 
       <div>
@@ -283,8 +283,8 @@ export default function Home() {
 
           <div>
             <p>
-              For more than four years of experience, I&apos;ve worked
-              across the full product lifecycle—from the data and APIs
+              For more than four years at <strong>Mesh WEB</strong>, I&apos;ve
+              worked across the full product lifecycle—from the data and APIs
               underneath to the interfaces people use every day.
             </p>
 
