@@ -48,7 +48,6 @@ const projects = [
     stack: ["Next.js", "NestJS", "PostgreSQL"],
     accent: "teal",
     image: "/projects/matter-workspace.jpg",
-    link: "https://REPLACE-WITH-LIVE-URL",
   },
 ];
 
