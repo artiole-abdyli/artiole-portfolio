@@ -416,3 +416,8 @@ to{opacity:1;transform:translateY(0)}
 @keyframes card-line{0%{transform:translateX(-100%)}60%,100%{transform:translateX(250%)}}
 @keyframes icon-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @media(prefers-reduced-motion:reduce){.stack-grid .tool-card::before{display:none}.stack-grid .tool-icon{animation:none}.stack-grid .tool-card:hover{transform:none}}
+
+/* Contact title: same shimmer as the logo */
+.contact-title .drop-in{background:linear-gradient(90deg,#15203a 0%,#15203a 38%,#6744be 45%,#b5baff 50%,#6744be 55%,#15203a 62%,#15203a 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.contact-title .drop-in.is-shown{animation:title-drop 1.15s cubic-bezier(.22,.9,.3,1.08) forwards,brand-shimmer 4s linear 1.2s infinite}
+@media(prefers-reduced-motion:reduce){.contact-title .drop-in{-webkit-text-fill-color:#15203a}.contact-title .drop-in.is-shown{animation:none}}
