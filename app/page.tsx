@@ -62,7 +62,7 @@ const capabilities = [
   [
     "02",
     "Backend & APIs",
-    "Designing Laravel backends, database logic, integrations and secure REST APIs.",
+    "Designing Laravel and Python backends, PostgreSQL and Supabase databases, integrations and secure REST APIs.",
   ],
   [
     "03",
